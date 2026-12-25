@@ -1,0 +1,44 @@
+<html lang="ur">
+< lang="ur">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NOVA AI</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<>
+
+  <div class="app">
+    <header>
+      <div class="logo">✦ NOVA AI</div>
+      <div class="status">● Personal AI Assistant</div>
+    </header>
+
+    <main id="chatBox">
+      <div class="message bot">
+        السلام علیکم! میں NOVA AI ہوں۔<br>
+        آپ مجھ سے وقت، تاریخ، حساب، روٹین، نوٹس اور یاد دہانی کے بارے میں بات کر سکتے ہیں۔
+        <br><br>
+        بتائیں، آج میں آپ کے لیے کیا کروں؟
+      </div>
+    </main>
+
+    <div class="suggestions">
+      <button onclick="quickSend('ابھی وقت کیا ہوا ہے؟')">🕒 وقت</button>
+      <button onclick="quickSend('آج کی تاریخ بتاؤ')">📅 تاریخ</button>
+      <button onclick="quickSend('میرے نوٹس دکھاؤ')">📝 نوٹس</button>
+      <button onclick="quickSend('میرا روٹین دکھاؤ')">📋 روٹین</button>
+    </div>
+
+    <footer>
+      <button id="micBtn" onclick="startVoice()">🎤</button>
+      <input id="userInput" type="text"
+        placeholder="NOVA سے کچھ پوچھیں..."
+        autocomplete="off">
+      <button id="sendBtn" onclick="sendMessage()">➤</button>
+    </footer>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>

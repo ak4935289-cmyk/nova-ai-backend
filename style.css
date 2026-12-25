@@ -1,0 +1,137 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #101426;
+  color: white;
+  padding: 15px;
+}
+
+.app {
+  max-width: 600px;
+  margin: auto;
+}
+
+header {
+  text-align: center;
+  padding: 25px 10px;
+}
+
+header h1 {
+  color: #00e5ff;
+  font-size: 32px;
+}
+
+header p {
+  color: #aaa;
+  margin-top: 8px;
+}
+
+.clock {
+  background: #1d2743;
+  border-radius: 15px;
+  padding: 25px;
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.clock h2 {
+  font-size: 35px;
+  color: #00e5ff;
+}
+
+.clock p {
+  margin-top: 8px;
+  color: #ccc;
+}
+
+.card {
+  background: #1d2743;
+  padding: 20px;
+  border-radius: 15px;
+  margin-bottom: 18px;
+}
+
+.card h2 {
+  margin-bottom: 15px;
+  color: #00e5ff;
+}
+
+input, textarea {
+  width: 100%;
+  padding: 13px;
+  margin: 8px 0;
+  border: none;
+  border-radius: 9px;
+  background: #303b59;
+  color: white;
+  font-size: 15px;
+}
+
+textarea {
+  min-height: 100px;
+  resize: vertical;
+}
+
+button {
+  background: #00bcd4;
+  color: #07111c;
+  border: none;
+  padding: 12px 18px;
+  border-radius: 9px;
+  font-weight: bold;
+  cursor: pointer;
+  margin: 6px 0;
+}
+
+button:hover {
+  background: #00e5ff;
+}
+
+#chatBox {
+  height: 220px;
+  overflow-y: auto;
+  background: #111a30;
+  padding: 12px;
+  border-radius: 10px;
+  margin-bottom: 10px;
+}
+
+.bot, .user {
+  padding: 10px;
+  margin: 7px 0;
+  border-radius: 9px;
+  overflow-wrap: anywhere;
+}
+
+.bot {
+  background: #263653;
+}
+
+.user {
+  background: #075b70;
+  text-align: right;
+}
+
+.input-area {
+  display: flex;
+  gap: 7px;
+}
+
+.input-area input {
+  flex: 1;
+  min-width: 0;
+}
+
+.voice-btn {
+  width: 100%;
+}
+
+#calcResult, #noteStatus, #reminderStatus {
+  margin-top: 10px;
+  color: #00e5ff;
+}
